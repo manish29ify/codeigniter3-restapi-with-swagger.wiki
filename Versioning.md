@@ -39,7 +39,7 @@ The supported version are from v1 to v99.
 
 ## Full example 
 
-`
+>
 \/**
 
  \* @OA\Get(
@@ -57,4 +57,3 @@ The supported version are from v1 to v99.
  \*/
 
     public function index_v1_get(){}
-`
