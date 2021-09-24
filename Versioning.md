@@ -40,17 +40,21 @@ The supported version are from v1 to v99.
 ## Full example 
 
 `
-     
- /**
-     * @OA\Get(
-     *     path="/v1/posts",
-     *     tags={"Posts"},
-     *     @OA\Response(response="404", description="Not Found"),
-     *     @OA\Response(response=200,description="Success"),
-     * )
-     */
-    public function index_v1_get()
-    {
-       
-    }
+\/**
+
+ \* @OA\Get(
+
+ \* path="/v1/posts",
+
+ \* tags={"Posts"},
+
+ \* @OA\Response(response="404", description="Not Found"),
+
+ \* @OA\Response(response=200,description="Success"),
+
+ \* )
+
+ \*/
+
+    public function index_v1_get(){}
 `
