@@ -1,4 +1,4 @@
-##  Versioning
+##  How to enable
 
 You can also use versioning by enabling it from config/routes.php
 
