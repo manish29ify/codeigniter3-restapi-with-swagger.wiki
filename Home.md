@@ -5,9 +5,26 @@
 
 
 ### Installation
-clone source code in you server using command in terminal (first verify git cli installation) or you can directly download scouce code From Here.
+You can install this setup by following any of the two method
+
+1. You can directly download scouce code From [Here](https://github.com/manish29ify/codeigniter3-restapi-with-swagger).
+   after that 
+
+`cd codeigniter3-restapi-with-swagger
+`
+
+`composer install
+`
+
+2. Clone source code in you server using command in terminal (first verify git cli installation) or 
 
 `git clone https://github.com/manish29ify/codeigniter3-restapi-with-swagger.git
+`
+
+`cd codeigniter3-restapi-with-swagger
+`
+
+`composer install
 `
 
 ***
