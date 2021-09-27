@@ -16,6 +16,8 @@ You can install this setup by following any of the two method
 `composer install
 `
 
+
+
 2. Clone source code in you server using command in terminal (first verify git cli installation) or 
 
 `git clone https://github.com/manish29ify/codeigniter3-restapi-with-swagger.git
