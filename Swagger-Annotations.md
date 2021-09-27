@@ -1,0 +1,1 @@
+The inbuilt documentation consist open api annotation for PHP, for more details you can visit [swagger-php](https://github.com/zircote/swagger-php)
