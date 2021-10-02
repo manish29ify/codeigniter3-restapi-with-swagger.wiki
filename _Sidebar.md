@@ -2,3 +2,8 @@
 2. [Versioning](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Versioning)
 3. [Silent Controller](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Silent-Controller)
 4. [Swagger-Annotations](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Swagger-Annotations)
+   *  [Get Request](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Swagger-Annotations)
+   *  [Post Request](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Swagger-Annotations)
+   *  [Put Request](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Swagger-Annotations)
+   *  [Patch Request](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Swagger-Annotations) 
+   *  [Delete Request](https://github.com/manish29ify/codeigniter3-restapi-with-swagger/wiki/Swagger-Annotations) 
